@@ -10,7 +10,7 @@ go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-YTPlayer/
 go to "download page":http://github.com/pupunzi/jquery.mb.YTPlayer/downloads
 
 h2. Dependencies:
-  * none
+  * jquery.metadata.js
 
 h2. JS call:
 
