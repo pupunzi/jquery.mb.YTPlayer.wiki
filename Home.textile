@@ -65,6 +65,5 @@ h2. Using jquery.mb.YTPlayer:
 *To initialize a YTPlayer as element background:*
   * set the meta data isBgndMovie of A tag to *true*;
   * set as HREF the url of the Youtube movie;
-  * set the opacity, the width and the quality as meta data;
-  * set the ID of the element you want as target of the background movie;
+  * set the opacity, the width and the quality, the ID of the element you want as target of the background movie as meta data;
   * initialize the element or the elements: $(".movie").mb_YTPlayer().
