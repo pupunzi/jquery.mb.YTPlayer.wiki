@@ -41,7 +41,7 @@ h2. meta data:
   * opacity: (int) 0 -> 1;
   * isBgndMovie: {width:'1990',mute:false}  // or false;
   * ratio: '4/3'  // or "16/9" to set the aspect ratio of the movie;
-  * quality: 'default'  // or "small", "medium", "large", "hd720";
+  * quality: 'default'  // or "small", "medium", "large", "hd720"; // -> NOT IMPLEMENTED YET!!!
   * muteSound: true // or false
   * hasControls: true // or false
   * bufferImg: (string) "Path to an image you whant to show while buffering"
