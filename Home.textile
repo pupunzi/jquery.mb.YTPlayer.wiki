@@ -36,7 +36,7 @@ Set the HTML elements for the controls:
 
 h2. meta data:
 
-*metadata are parameters setted in the class attribut of the TAG.
+*metadata are parameters setted in the class attribute of the TAG.
 
   * opacity: (int) 0 -> 1;
   * isBgndMovie: {width:'1990',mute:false}  // or false or true (in this case the movie will be width: '100%' and mute:true by default);
