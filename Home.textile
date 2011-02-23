@@ -51,15 +51,13 @@ For example: <code><a id="bgndVideo" href="http://www.youtube.com/watch?v=MR9av-
 
 h2. Using jquery.mb.YTPlayer:
 
-
- *To initialize a YTPlayer as simple player:*
+*To initialize a YTPlayer as simple player:*
 
   * set the meta data isBgndMovie of A tag to *false*;
   * set as HREF the url of the Youtube movie;
   * initialize the element or the elements: $(".movie").mb_YTPlayer();
 
-
- *To initialize a YTPlayer as background:*
+*To initialize a YTPlayer as background:*
 
   * set the meta data isBgndMovie of A tag to *true*;
   * set as HREF the url of the Youtube movie;
