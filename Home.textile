@@ -5,7 +5,7 @@ You can even use a movie as background of your HTML page.
 
 !http://dl.dropbox.com/u/1976976/gitHub//mb.YTVPlayer-1.jpg!
 
-h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.html 
+h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.html
 go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-YTPlayer/
 go to "download page":http://github.com/pupunzi/jquery.mb.YTPlayer/downloads
 
