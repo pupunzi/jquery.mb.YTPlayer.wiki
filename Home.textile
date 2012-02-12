@@ -40,6 +40,7 @@ h2. meta data:
 
   * opacity: (int) 0 -> 1;
   * isBgndMovie: {width:'1990',mute:false}  // or false or true (in this case the movie will be width: '100%' and mute:true by default);
+  * showControls:true // If you set the player as background you can show controls adding this parameter;
   * ratio: '4/3'  // or "16/9" to set the aspect ratio of the movie;
   * quality: 'default'  // or "small", "medium", "large", "hd720";  (not implemented yet);
   * muteSound: true // or false (not implemented yet);
@@ -72,3 +73,33 @@ h2. Using jquery.mb.YTPlayer:
   * set as HREF the url of the Youtube movie;
   * set the opacity, the width, mute, the quality and the ID of the element you want as target of the background movie as meta data;
   * initialize the element or the elements: $(".movie").mb_YTPlayer().
+
+h2. External methods
+
+*$.fn.changeMovie(URL)*
+This method let you change the video of the specified player.
+For example:
+<pre><code><button onclick="$('#bgndVideo').changeMovie('http://www.youtube.com/watch?v=dZaD9CHZecE')"> Vito Acconci - Undertone 1972 (extract) </button></code></pre>
+
+*$.fn.getPlayer()*
+Let you get the player of the corresponding DOM element.
+
+*$.fn.playVideo()*
+Let you play the video.
+For example:
+<pre><code><button onclick="$('#bgndVideo').getPlayer().playVideo()">play</button></code></pre>
+
+*$.fn.pauseVideo()*
+Let you pause the video.
+For example:
+<pre><code><button onclick="$('#bgndVideo').getPlayer().pauseVideo()">pause</button></code></pre>
+
+*$.fn.changeVolume()*
+Let you change the video volume.
+For example:
+<pre><code><button onclick="$('#bgndVideo').getPlayer().changeVolume(0)">mute</button></code></pre>
+
+*$.fn.getPlayerState()*
+Let you retrive the state of the playing video.
+For example:
+<pre><code><button onclick="alert($('#bgndVideo').getPlayer().getPlayerState())">get state</button></code></pre>
