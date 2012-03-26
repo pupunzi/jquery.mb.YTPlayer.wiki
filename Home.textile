@@ -45,12 +45,13 @@ h2. meta data:
   * quality: 'default'  // or "small", "medium", "large", "hd720";  (not implemented yet);
   * muteSound: true // or false (not implemented yet);
   * hasControls: true // or false (not implemented yet);
-  * bufferImg: (string) Path to an image you whant to show while buffering;
-  * ID: (string) the ID of the DOM element where you want the video background; if not specified it takes the "body".
+  * bufferImg: (string) // Path to an image you whant to show while buffering;
+  * ID: (string) // the ID of the DOM element where you want the video background; if not specified it takes the "body".
+  * optimizeDisplay: true // will fit the video size into the window size optimizing the view
 
 For example: 
 
-<pre><code><a id="bgndVideo" href="http://www.youtube.com/watch?v=MR9av-I35ME" class="movie {opacity:.4, isBgndMovie:{width:'1990',mute:false}, ratio:'4/3', quality:"hd720"}">Bill Viola</a></code></pre>
+<pre><code><a id="bgndVideo" href="http://www.youtube.com/watch?v=MR9av-I35ME" class="movie {opacity:.4, isBgndMovie:{width:'window',mute:false}, optimizeDisplay: true, ratio:'4/3', quality:"default"}">Bill Viola</a></code></pre>
 
 h2. Using jquery.mb.YTPlayer:
 
@@ -76,10 +77,10 @@ h2. Using jquery.mb.YTPlayer:
 
 h2. External methods
 
-*$.fn.changeMovie(URL)*
-This method let you change the video of the specified player.
+*$.fn.changeMovie(URL, opt)*
+This method let you change the video of the specified player passing a new parameter object to set specific properties.
 For example:
-<pre><code><button onclick="$('#bgndVideo').changeMovie('http://www.youtube.com/watch?v=dZaD9CHZecE')"> Vito Acconci - Undertone 1972 (extract) </button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').changeMovie('http://www.youtube.com/watch?v=dZaD9CHZecE', {opacity:.4, ratio:'16/9'})"> Vito Acconci - Undertone 1972 (extract) </button></code></pre>
 
 *$.fn.getPlayer()*
 Let you get the player of the corresponding DOM element.
