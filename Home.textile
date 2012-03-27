@@ -44,8 +44,9 @@ h2. meta data:
   * ratio: '4/3'  // or "16/9" to set the aspect ratio of the movie;
   * quality: 'default'  // or "small", "medium", "large", "hd720";
   * bufferImg: (string) // Path to an image you whant to show while buffering;
-  * ID: (string) // the ID of the DOM element where you want the video background; if not specified it takes the "body".
-  * optimizeDisplay: true // will fit the video size into the window size optimizing the view
+  * ID: (string) // the ID of the DOM element where you want the video background; if not specified it takes the "body";
+  * optimizeDisplay: true // (boolean) will fit the video size into the window size optimizing the view;
+  * loop: true // (boolean) or false loops the movie once ended.
 
 For example: 
 
