@@ -94,10 +94,10 @@ Let you pause the video.
 For example:
 <pre><code><button onclick="$('#bgndVideo').getPlayer().pauseVideo()">pause</button></code></pre>
 
-*$.fn.changeVolume()*
+*$.fn.setYTPVolume(val)*
 Let you change the video volume.
 For example:
-<pre><code><button onclick="$('#bgndVideo').getPlayer().changeVolume(0)">mute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').getPlayer().setYTPVolume(0)">mute</button></code></pre>
 
 *$.fn.getPlayerState()*
 Let you retrive the state of the playing video.
