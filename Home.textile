@@ -8,6 +8,7 @@ You can even use a movie as background of your HTML page.
 h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.html
 go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-YTPlayer/
 go to "download page":http://github.com/pupunzi/jquery.mb.YTPlayer/downloads
+go to the "WordPress® component page":http://wordpress.org/extend/plugins/wpmbytplayer/
 
 h2. Dependencies:
   * jquery.metadata.js
