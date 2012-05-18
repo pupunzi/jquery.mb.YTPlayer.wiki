@@ -45,7 +45,7 @@ h2. meta data:
   * *isBgndMovie*: {width:'1990',mute:false}  // or isBgndMovie:true (in this case the movie will be width: 'window' and mute:true by default);
   * *showControls*: true // or false If you set the player as background you can show controls adding this parameter;
   * *ratio*: '4/3'  // or "16/9" to set the aspect ratio of the movie;
-  * *quality*: 'default'  // or "small", "medium", "large", "hd720";
+  * *quality*: 'default'  // or "small", "medium", "large", "hd720", "hd1080", "highres";
   * *bufferImg*: (string) // Path to an image you whant to show while buffering;
   * *ID*: (string) // the ID of the DOM element where you want the video background; if not specified it takes the "body";
   * *optimizeDisplay*: true // (boolean) will fit the video size into the window size optimizing the view;
