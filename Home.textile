@@ -22,9 +22,7 @@ h2. JS call:
 
 h2. HTML constructor:
 
-<pre><code>
-  <a id="bgndVideo" href="http://www.youtube.com/watch?v=MR9av-I35ME" class="movie {opacity:.4, isBgndMovie:{width:'1990',mute:false}, ratio:'4/3'}">Bill Viola</a>
-</code></pre>
+<pre><code><a id="bgndVideo" class="player" data-property="{videoURL:'http://youtu.be/BsekcY04xvQ',containment:'body',autoPlay:true, mute:true, startAt:0, opacity:1}">My video</a></code></pre>
 
 h2. Parameters:
 
