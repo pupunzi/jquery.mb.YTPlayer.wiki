@@ -16,7 +16,7 @@ h2. JS call:
 
 <pre><code>
     $(function(){
-      $(".movie").mb_YTPlayer();
+      $(".player").mb_YTPlayer();
     });
 </code></pre>
 
