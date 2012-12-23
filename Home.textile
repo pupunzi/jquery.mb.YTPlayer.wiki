@@ -37,45 +37,36 @@ Set the HTML elements for the controls:
   * $.YTPlayer.controls.mute= "<code><img src='images/mute.png'></code>"
   * $.YTPlayer.controls.unmute= "<code><img src='images/unmute.png'></code>"
 
-h2. meta data:
+h2. data-property:
 
-*metadata are parameters setted in the class attribute of the TAG.
+*data-property is an attribute of the TAG where you can pass the settings of the player.
 
-  * *opacity*: (int) 0 -> 1;
-  * *isBgndMovie*: {width:'1990',mute:false}  // or isBgndMovie:true (in this case the movie will be width: 'window' and mute:true by default);
+  * *opacity*: 1 //(int) 0 -> Set the opacity of the player;
+  * *mute*:  true  //(boolean) mute the audio;
   * *showControls*: true // or false If you set the player as background you can show controls adding this parameter;
   * *ratio*: '4/3'  // or "16/9" to set the aspect ratio of the movie;
   * *quality*: 'default'  // or "small", "medium", "large", "hd720", "hd1080", "highres";
-  * *bufferImg*: (string) // Path to an image you whant to show while buffering;
-  * *ID*: (string) // the ID of the DOM element where you want the video background; if not specified it takes the "body";
+  * *containment*: (string) // the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element;
   * *optimizeDisplay*: true // (boolean) will fit the video size into the window size optimizing the view;
   * *loop*: true // (boolean) or false loops the movie once ended.
+  * *startAt*: 20 // (int) Set the seconds the video should start at.
+  * *showYTLogo*: true // (boolean) Show or hide the YT logo and the link to the original video URL.
+  * *showControls*: true // (boolean) Show or hide the controls bar at the bottom of the page.
 
-For example: 
-
-<pre><code><a id="bgndVideo" href="http://www.youtube.com/watch?v=MR9av-I35ME" class="movie {opacity:.4, isBgndMovie:{width:'window',mute:false}, optimizeDisplay: true, ratio:'4/3', quality:"default"}">Bill Viola</a></code></pre>
 
 h2. Using jquery.mb.YTPlayer:
 
 *To initialize a YTPlayer as simple player:*
 
-  * set the meta data isBgndMovie of A tag to *false*;
-  * set as HREF the url of the Youtube movie;
-  * initialize the element or the elements: $(".movie").mb_YTPlayer();
+<pre><code><div id="P1" class="player" style="display:block; margin: auto; background: rgba(0,0,0,0.5)" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'self',startAt:50,mute:false,autoPlay:false,loop:false,opacity:.8}"></div></code></pre>
 
 *To initialize a YTPlayer as background:*
 
-  * set the meta data isBgndMovie of A tag to *true*;
-  * set as HREF the url of the Youtube movie;
-  * set the opacity, the width, mute and the quality as meta data;
-  * initialize the element or the elements: $(".movie").mb_YTPlayer();
+<pre><code><a id="bgndVideo" class="player" data-property="{videoURL:'http://youtu.be/BsekcY04xvQ',containment:'body',autoPlay:true, mute:true, startAt:0, opacity:1}">My video</a></code></pre>
 
 *To initialize a YTPlayer as element background (from v. 1.2.1):*
 
-  * set the meta data isBgndMovie of A tag to *true*;
-  * set as HREF the url of the Youtube movie;
-  * set the opacity, the width, mute, the quality and the ID of the element you want as target of the background movie as meta data;
-  * initialize the element or the elements: $(".movie").mb_YTPlayer().
+<pre><code><div id="P1" class="player" style="display:block; margin: auto; background: rgba(0,0,0,0.5)" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'#ElementID',startAt:0,mute:false,autoPlay:false,loop:false,opacity:1}"></div></code></pre>
 
 h2. External methods
 
