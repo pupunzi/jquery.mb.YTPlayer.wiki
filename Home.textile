@@ -91,7 +91,7 @@ For example:
 *$.fn.setYTPVolume(val)*
 Let you change the video volume.
 For example:
-<pre><code><button onclick="$('#bgndVideo').getPlayer().setYTPVolume(0)">mute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').getPlayer().setVolume(0)">mute</button></code></pre>
 
 *$.fn.getPlayerState()*
 Let you retrive the state of the playing video.
