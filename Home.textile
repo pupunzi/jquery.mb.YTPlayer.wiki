@@ -158,6 +158,4 @@ For example:
 *$.fn.playNext()*
 Available only if you are playing a video list; goes to the next video in the play list.
 For example:
-<pre><code>
-    <button onclick="jQuery('#bgndVideo').playNext()">play next</button>
-</code></pre>
+<pre><code><button onclick="jQuery('#bgndVideo').playNext()">play next</button></code></pre>
