@@ -86,9 +86,9 @@ h2. Play a list of videos (from v. 2.5.0)
 This method accepts 3 parameters:
 # videos: (array) the array of objects describing each video.
 # shuffle: (boolean) setting this to true you can have a random sequence of videos.
-# callback: (function) A callback function fired on each video change. it accept the actual "video" as parameter. Yhe "video" element passed to the function contains all the information retrived using the Feed API.
+# callback: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b>.
 
-h3. video.videoData properties:
+h4. video.videoData properties:
 
 * category
 * commentCount
@@ -154,3 +154,10 @@ For example:
 Let you retrive the state of the playing video.
 For example:
 <pre><code><button onclick="alert($('#bgndVideo').getPlayer().getPlayerState())">get state</button></code></pre>
+
+*$.fn.playNext()*
+Available only if you are playing a video list; goes to the next video in the play list.
+For example:
+<pre><code>
+    <button onclick="jQuery('#bgndVideo').playNext()">play next</button>
+</code></pre>
