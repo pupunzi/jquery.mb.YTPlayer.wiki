@@ -9,7 +9,7 @@ h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.htm
 go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-YTPlayer/
 go to "download page":http://github.com/pupunzi/jquery.mb.YTPlayer/downloads
 
-h3. Now available also as WordPress® component:
+h3. Available also as WordPress® component:
 go to the "WordPress® component page":http://wordpress.org/extend/plugins/wpmbytplayer/
 
 h2. JS call:
