@@ -86,13 +86,26 @@ h2. Play a list of videos (from v. 2.5.0)
 This method accepts 3 parameters:
 # videos: (array) the array of objects describing each video.
 # shuffle: (boolean) setting this to true you can have a random sequence of videos.
-# callback: (function) A callback function fired on each video change. it accept the actual "video" as parameter. Yhe "video" element passed to the function contains all the information retrived using the Feed API:
+# callback: (function) A callback function fired on each video change. it accept the actual "video" as parameter. Yhe "video" element passed to the function contains all the information retrived using the Feed API.
 
-* video.videoData.id
-* video.videoData.title
-* video.videoData.duration (You can format as date using the built in jQuery.mbYTPlayer.formatTime method.
-* video.videoData.viewCount
+h3. video.videoData properties:
 
+* category
+* commentCount
+* description
+* duration
+* favoriteCount
+* id
+* likeCount
+* player
+* rating
+* ratingCount
+* thumbnail
+* title
+* updated
+* uploaded
+* uploader
+* viewCount
 
 Example: 
 <pre><code>
