@@ -63,6 +63,55 @@ h2. Using jquery.mb.YTPlayer:
 
 <pre><code><div id="P1" class="player" style="display:block; margin: auto; background: rgba(0,0,0,0.5)" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'#ElementID',startAt:0,mute:false,autoPlay:false,loop:false,opacity:1}"></div></code></pre>
 
+h2. Play a list of videos (from v. 2.5.0)
+
+* Define an array of objects containing the definition of each video:
+
+<pre><code>
+        var videos = [
+             // a fake URL to test the component efficiency
+            {videoURL:"xxxxxxxxx",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false},
+            {videoURL:"VuaJAgx0x_4",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true},
+            {videoURL: "3ovA7zeviRo",containment:'body',autoPlay:true, mute:true, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:false},
+            {videoURL: "u9k1FaMIYTs",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true}
+        ];
+</code></pre>
+
+* Initialize the player using the "$.fn.YTPlaylist(videos, shuffle, callback)" method:
+
+<pre><code>
+   jQuery("#[playerID]").YTPlaylist(videos);
+</code></pre>
+
+This method accepts 3 parameters:
+# videos: (array) the array of objects describing each video.
+# shuffle: (boolean) setting this to true you can have a random sequence of videos.
+# callback: (function) A callback function fired on each video change. it accept the actual "video" as parameter. Yhe "video" element passed to the function contains all the information retrived using the Feed API:
+
+* video.videoData.id
+* video.videoData.title
+* video.videoData.duration (You can format as date using the built in jQuery.mbYTPlayer.formatTime method.
+* video.videoData.viewCount
+
+
+Example: 
+<pre><code>
+        var videos = [
+             // a fake URL to test
+            {videoURL:"xxxxxxxxx",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false},
+            {videoURL:"VuaJAgx0x_4",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true},
+            {videoURL: "3ovA7zeviRo",containment:'body',autoPlay:true, mute:true, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:false},
+            {videoURL: "u9k1FaMIYTs",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true}
+        ];
+
+        jQuery("#myPlayerID").YTPlaylist(videos, false, function(video){
+            jQuery("#videoID").html(video.videoData.id);
+            jQuery("#videoTitle").html(video.videoData.title);
+            jQuery("#videoDuration").html(jQuery.mbYTPlayer.formatTime(video.videoData.duration));
+            jQuery("#viewCount").html(video.videoData.viewCount);
+        });
+</code></pre>
+
 h2. External methods
 
 *$.fn.changeMovie(URL, opt)*
