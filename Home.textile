@@ -44,6 +44,7 @@ h2. data-property:
   * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element;
   * *optimizeDisplay*: true (boolean) will fit the video size into the window size optimizing the view;
   * *loop*: true (boolean) or false loops the movie once ended.
+  * *vol*: 1 to 100 (number) set the volume level of the video.
   * *startAt*: 20 (int) Set the seconds the video should start at.
   * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
   * *showControls*: true (boolean) Show or hide the controls bar at the bottom of the page.
