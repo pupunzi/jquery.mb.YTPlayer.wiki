@@ -39,14 +39,14 @@ h2. data-property:
   * *opacity*: 1 //(int) 0 -> Set the opacity of the player;
   * *mute*:  true  //(boolean) mute the audio;
   * *showControls*: true // or false If you set the player as background you can show controls adding this parameter;
-  * *ratio*: '4/3'  // or "16/9" to set the aspect ratio of the movie;
-  * *quality*: 'default'  // or "small", "medium", "large", "hd720", "hd1080", "highres";
-  * *containment*: (string) // the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element;
-  * *optimizeDisplay*: true // (boolean) will fit the video size into the window size optimizing the view;
-  * *loop*: true // (boolean) or false loops the movie once ended.
-  * *startAt*: 20 // (int) Set the seconds the video should start at.
-  * *showYTLogo*: true // (boolean) Show or hide the YT logo and the link to the original video URL.
-  * *showControls*: true // (boolean) Show or hide the controls bar at the bottom of the page.
+  * *ratio*: '4/3' or "16/9" to set the aspect ratio of the movie;
+  * *quality*: 'default' or "small", "medium", "large", "hd720", "hd1080", "highres";
+  * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element;
+  * *optimizeDisplay*: true (boolean) will fit the video size into the window size optimizing the view;
+  * *loop*: true (boolean) or false loops the movie once ended.
+  * *startAt*: 20 (int) Set the seconds the video should start at.
+  * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
+  * *showControls*: true (boolean) Show or hide the controls bar at the bottom of the page.
 
 
 h2. Using jquery.mb.YTPlayer:
