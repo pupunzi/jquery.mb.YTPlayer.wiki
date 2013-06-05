@@ -12,6 +12,10 @@ go to "download page":http://github.com/pupunzi/jquery.mb.YTPlayer/downloads
 h3. Available also as WordPress® component:
 go to the "WordPress® component page":http://wordpress.org/extend/plugins/wpmbytplayer/
 
+h3. Important notice!
+
+This player <b>doesn't work as background for devices</b> due to the restriction policy adopted by all on managing multimedia files via javascript. It fallsback to the default Youtube player if used as player (not applied to the body).
+
 h2. JS call:
 
 <pre><code>
