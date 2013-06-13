@@ -165,7 +165,7 @@ For example:
 *$.fn.setYTPVolume(val)*
 Let you change the video volume.
 For example:
-<pre><code><button onclick="$('#bgndVideo').setYTPVolume(20)">mute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').setYTPVolume(20)">change volume</button></code></pre>
 
 *$.fn.muteYTPVolume()*
 Let you mute the audio.
