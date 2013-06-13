@@ -28,14 +28,6 @@ h2. HTML constructor:
 
 <pre><code><a id="bgndVideo" class="player" data-property="{videoURL:'http://youtu.be/BsekcY04xvQ',containment:'body',autoPlay:true, mute:true, startAt:0, opacity:1}">My video</a></code></pre>
 
-h2. Parameters:
-
-Set the HTML elements for the controls:
-  * $.YTPlayer.controls.play= "<code><img src='images/play.png'></code>"
-  * $.YTPlayer.controls.pause= "<code><img src='images/pause.png'></code>"
-  * $.YTPlayer.controls.mute= "<code><img src='images/mute.png'></code>"
-  * $.YTPlayer.controls.unmute= "<code><img src='images/unmute.png'></code>"
-
 h2. data-property:
 
 *data-property is an attribute of the TAG where you can pass the settings of the player.
