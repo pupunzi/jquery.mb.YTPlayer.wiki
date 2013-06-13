@@ -63,6 +63,8 @@ h2. Using jquery.mb.YTPlayer:
 
 h2. Play a list of videos (from v. 2.5.0)
 
+*$.fn.YTPlaylist(videos, shuffle, callback)*
+
 * Define an array of objects containing the properties for each video:
 
 <pre><code>var videos = [
