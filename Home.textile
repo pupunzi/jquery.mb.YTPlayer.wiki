@@ -116,10 +116,10 @@ Example:
         ];
 
         jQuery("#myPlayerID").YTPlaylist(videos, false, function(video){
-                jQuery("#videoID").html(video.videoData.id);
-                jQuery("#videoTitle").html(video.videoData.title);
-                jQuery("#videoDuration").html(jQuery.mbYTPlayer.formatTime(video.videoData.duration));
-                jQuery("#viewCount").html(video.videoData.viewCount);
+                   jQuery("#videoID").html(video.videoData.id);
+                   jQuery("#videoTitle").html(video.videoData.title);
+                   jQuery("#videoDuration").html(jQuery.mbYTPlayer.formatTime(video.videoData.duration));
+                   jQuery("#viewCount").html(video.videoData.viewCount);
         });
 </code></pre>
 
