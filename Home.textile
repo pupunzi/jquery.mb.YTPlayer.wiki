@@ -133,28 +133,54 @@ Example:
 
 h2. External methods
 
-*$.fn.changeMovie(URL, opt)*
-This method let you change the video of the specified player passing a new parameter object to set specific properties.
+*$.fn.changeMovie(opt)*
+This method let you change the video of the specified player.
+It accept an Object as parameter containing all the data-property (see above) you need for the video; the only required is the *videoURL* parameter that can contain either the complete URL or the short URL provided by Youtube or the video ID.
 For example:
-<pre><code><button onclick="$('#bgndVideo').changeMovie('http://www.youtube.com/watch?v=dZaD9CHZecE', {opacity:.4, ratio:'16/9'})"> Vito Acconci - Undertone 1972 (extract) </button></code></pre>
+<pre><code><button onclick="jQuery('#bgndVideo').changeMovie({videoURL:'http://youtu.be/3ovA7zeviRo',ratio:'4/3'})"> Dan Graham - Body Press, 1972 </button></code></pre>
 
 *$.fn.getPlayer()*
 Let you get the player of the corresponding DOM element.
 
-*$.fn.playVideo()*
+*$.fn.playYTP()*
 Let you play the video.
 For example:
-<pre><code><button onclick="$('#bgndVideo').getPlayer().playVideo()">play</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').playYTP()">play</button></code></pre>
 
-*$.fn.pauseVideo()*
+*$.fn.pauseYTP()*
 Let you pause the video.
 For example:
-<pre><code><button onclick="$('#bgndVideo').getPlayer().pauseVideo()">pause</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').pauseYTP()">pause</button></code></pre>
+
+*$.fn.stopYTP()*
+Let you stop the video.
+For example:
+<pre><code><button onclick="$('#bgndVideo').stopYTP()">stop</button></code></pre>
+
+*$.fn.fullscreen()*
+Let you switch video from background to front.
+For example:
+<pre><code><button onclick="$('#bgndVideo').fullscreen()">bring to front / send to back</button></code></pre>
 
 *$.fn.setYTPVolume(val)*
 Let you change the video volume.
 For example:
-<pre><code><button onclick="$('#bgndVideo').getPlayer().setVolume(0)">mute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').setYTPVolume(20)">mute</button></code></pre>
+
+*$.fn.muteYTPVolume()*
+Let you mute the audio.
+For example:
+<pre><code><button onclick="$('#bgndVideo').muteYTPVolume()">mute</button></code></pre>
+
+*$.fn.unmuteYTPVolume()*
+Let you mute the audio.
+For example:
+<pre><code><button onclick="$('#bgndVideo').unmuteYTPVolume()">unmute</button></code></pre>
+
+*$.fn.toggleVolume()*
+Let you switch from mute to unmute.
+For example:
+<pre><code><button onclick="$('#bgndVideo').toggleVolume()">unmute/unmute</button></code></pre>
 
 *$.fn.getPlayerState()*
 Let you retrive the state of the playing video.
