@@ -65,15 +65,13 @@ h2. Play a list of videos (from v. 2.5.0)
 
 * Define an array of objects containing the properties for each video:
 
-<pre><code>
-        var videos = [
+<pre><code>var videos = [
              // a fake URL to test the component efficiency
             {videoURL:"xxxxxxxxx",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false},
             {videoURL:"VuaJAgx0x_4",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true},
             {videoURL: "3ovA7zeviRo",containment:'body',autoPlay:true, mute:true, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:false},
             {videoURL: "u9k1FaMIYTs",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true}
-        ];
-</code></pre>
+        ];</code></pre>
 
 * Initialize the player using the "$.fn.YTPlaylist(videos, shuffle, callback)" method:
 
