@@ -189,9 +189,9 @@ h2. Events
 The player triggers a specific event for each state:
 
 * *YTPUnstarted*: before the video start playing
+* *YTPBuffering*: when video is buffering
 * *YTPStart*: when the video start playing
 * *YTPPause*: when the video pause
-* *YTPBuffering*: when video is buffering
 * *YTPEnd*: when video end
 
 You can use these events to fire functions on a specific event as follow:
