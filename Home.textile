@@ -183,3 +183,22 @@ For example:
 Available only if you are playing a video list; goes to the next video in the play list.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').playNext()">play next</button></code></pre>
+
+h2. Events
+
+The player triggers a specific event for each state:
+
+* *YTPUnstarted*: before the video start playing
+* *YTPStart*: when the video start playing
+* *YTPPause*: when the video pause
+* *YTPBuffering*: when video is buffering
+* *YTPEnd*: when video end
+
+You can use these events to fire functions on a specific event as follow:
+
+<pre><code>
+$('#bgndVideo').on("YTPEnd",function(){
+   //your code goes here
+}
+</code></pre>
+
