@@ -190,8 +190,8 @@ The player triggers a specific event for each state:
 * *YTPStart*: when the video start playing
 * *YTPPause*: when the video pause
 * *YTPEnd*: when video end
-* *YTPFullScreenStart*: when video enters in full screen modality
-* *YTPFullScreenEnd*: when video exit in full screen modality
+* *YTPFullScreenStart*: when video goes full screen modality
+* *YTPFullScreenEnd*: when video exit full screen modality
 
 You can use these events to fire functions on a specific event as follow:
 
