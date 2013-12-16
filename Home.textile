@@ -166,8 +166,8 @@ Let you switch from mute to unmute.
 For example:
 <pre><code><button onclick="$('#bgndVideo').toggleVolume()">unmute/unmute</button></code></pre>
 
-*$.fn.getPlayerState()*
-Let you retrive the state of the playing video.
+*$.fn.getPlayer()*
+Let you retrive the original player returned by the YouTube API. You can then apply all the methods available on the API itself.
 For example:
 <pre><code><button onclick="alert($('#bgndVideo').getPlayer().getPlayerState())">get state</button></code></pre>
 
