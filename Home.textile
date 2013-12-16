@@ -176,6 +176,10 @@ Available only if you are playing a video list; goes to the next video in the pl
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').playNext()">play next</button></code></pre>
 
+*$.fn.playPrev()*
+Available only if you are playing a video list; goes to the previous video in the play list.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').playPrev()">play previous</button></code></pre>
 h2. Events
 
 The player triggers a specific event for each state:
