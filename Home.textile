@@ -123,9 +123,6 @@ It accept an Object as parameter containing all the data-property (see above) yo
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').changeMovie({videoURL:'http://youtu.be/3ovA7zeviRo',ratio:'4/3'})"> Dan Graham - Body Press, 1972 </button></code></pre>
 
-*$.fn.getPlayer()*
-Let you get the player of the corresponding DOM element.
-
 *$.fn.playYTP()*
 Let you play the video.
 For example:
