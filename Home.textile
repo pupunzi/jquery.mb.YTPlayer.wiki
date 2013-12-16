@@ -157,7 +157,7 @@ For example:
 <pre><code><button onclick="$('#bgndVideo').muteYTPVolume()">mute</button></code></pre>
 
 *$.fn.unmuteYTPVolume()*
-Let you mute the audio.
+Let you unmute the audio.
 For example:
 <pre><code><button onclick="$('#bgndVideo').unmuteYTPVolume()">unmute</button></code></pre>
 
