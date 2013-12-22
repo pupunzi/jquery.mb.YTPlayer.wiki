@@ -198,3 +198,6 @@ $('#bgndVideo').on("YTPEnd",function(){
 }
 </code></pre>
 
+h2. Google Analytics
+
+If you are tracking your site with Google Analytics each player included into a page will generate a ga_event to get statistics for that video under the "Behavior > Events" Google Analytics tab.
