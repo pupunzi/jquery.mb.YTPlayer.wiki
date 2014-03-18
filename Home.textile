@@ -32,19 +32,22 @@ h2. data-property:
 
 *data-property is an attribute of the TAG where you can pass the settings of the player.
 
-  * *opacity*: 1 //(int) 0 -> Set the opacity of the player;
-  * *mute*:  true  //(boolean) mute the audio;
-  * *showControls*: true // or false If you set the player as background you can show controls adding this parameter;
-  * *ratio*: '4/3' or "16/9" to set the aspect ratio of the movie;
-  * *quality*: 'default' or "small", "medium", "large", "hd720", "hd1080", "highres";
-  * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element;
-  * *optimizeDisplay*: true (boolean) will fit the video size into the window size optimizing the view;
+  * *mute*:  true (boolean) mute the audio;
+  * *showControls*: true (boolean) show or hide the player controls;
+  * *ratio*: '4/3' or "16/9" (string) to set the aspect ratio of the movie.
+  * *quality*: 'default' or "small", "medium", "large", "hd720", "hd1080", "highres".
+  * *opacity*: 0 to 1 (number) define the opacity of the video.
+  * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element.
+  * *optimizeDisplay*: true (boolean) will fit the video size into the window size optimizing the view.
   * *loop*: true (boolean) or false loops the movie once ended.
   * *vol*: 1 to 100 (number) set the volume level of the video.
-  * *startAt*: 20 (int) Set the seconds the video should start at.
+  * *startAt*: 20 (number) Set the seconds the video should start at.
+  * *stopAt*: 20 (number) Set the seconds the video should stop at. If 0 is ignored.
   * *autoplay*: true (boolean) or false play the video once ready.
   * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
   * *showControls*: true (boolean) Show or hide the controls bar at the bottom of the page.
+  * *addRaster*: false (boolean) Show or hide a raster image over the video.
+  * *realfullscreen*: true (boolean) activate the new HTML5 full screen behavior.
 
 
 h2. Using jquery.mb.YTPlayer:
