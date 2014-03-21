@@ -198,7 +198,7 @@ You can use these events to fire functions on a specific event as follow:
 <pre><code>
 $('#bgndVideo').on("YTPEnd",function(){
    //your code goes here
-}
+});
 </code></pre>
 
 h2. Google Analytics
