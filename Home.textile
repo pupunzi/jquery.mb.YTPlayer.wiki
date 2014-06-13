@@ -48,7 +48,7 @@ h2. data-property:
   * *showControls*: true (boolean) Show or hide the controls bar at the bottom of the page.
   * *addRaster*: false (boolean) Show or hide a raster image over the video.
   * *realfullscreen*: true (boolean) activate the new HTML5 full screen behavior.
-
+  * *gaTrack*: true (boolean) activate the Google Analytics event tracker for that player.
 
 h2. Using jquery.mb.YTPlayer:
 
