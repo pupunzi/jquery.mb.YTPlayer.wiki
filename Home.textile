@@ -184,16 +184,16 @@ h2. Events
 
 The player triggers a specific event for each state:
 
-* *YTPUnstarted*: before the video start playing; you can retrive the time on the event object.
-* *YTPBuffering*: when video is buffering; you can retrive the time on the event object.
-* *YTPStart*: when the video start playing; you can retrive the time on the event object.
-* *YTPPause*: when the video pause; you can retrive the time on the event object.
-* *YTPEnd*: when video end; you can retrive the time on the event object.
+* *YTPUnstarted*: before the video start playing (time is passed on the event object)
+* *YTPBuffering*: when video is buffering (time is passed on the event object)
+* *YTPStart*: when the video start playing (time is passed on the event object)
+* *YTPPause*: when the video pause (time is passed on the event object)
+* *YTPEnd*: when video end; you can retrieve the time on the event object.
 * *YTPFullScreenStart*: when video goes full screen modality
 * *YTPFullScreenEnd*: when video exit full screen modality
 * *YTPMuted*: when video is muted
 * *YTPUnmuted*: when video is unmuted
-* *YTPTime*: fired every seconds; you can retrive the time on the event object. 
+* *YTPTime*: fired every seconds (time is passed on the event object)
 
 You can use these events to fire functions on a specific event as follow:
 
