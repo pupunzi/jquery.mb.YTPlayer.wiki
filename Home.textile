@@ -116,7 +116,7 @@ jQuery("#myPlayerID").YTPlaylist(videos, false, function(video){
    jQuery("#viewCount").html(video.videoData.viewCount);
 });
 </code></pre>
-Or using the YTPData event fired once the data are retreived:
+Or using the YTPData event fired once the data are retrieved:
 <pre><code>
 jQuery("#myPlayerID").on("YTPData", function(e){
     YTPConsole.append("******************************");
@@ -203,6 +203,7 @@ The player triggers a specific event for each state:
 * *YTPMuted*: when video is muted
 * *YTPUnmuted*: when video is unmuted
 * *YTPTime*: fired every seconds (time is passed on the event object)
+* *YTPData*: fired on feed data retrieved
 
 You can use these events to fire functions on a specific event as follow:
 
