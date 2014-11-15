@@ -207,8 +207,8 @@ The player triggers a specific event for each state:
 * *YTPFullScreenEnd*: when video exit full screen modality
 * *YTPMuted*: when video is muted
 * *YTPUnmuted*: when video is unmuted
-* *YTPTime*: fired every seconds (time is passed on the event object)
-* *YTPData*: fired on feed data retrieved
+* *YTPTime*: fired every seconds (time is passed on the event object: e.time)
+* *YTPData*: fired on feed data retrieved (prop are passed on the event object: e.prop)
 
 You can use these events to fire functions on a specific event as follow:
 
