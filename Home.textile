@@ -116,6 +116,15 @@ jQuery("#myPlayerID").YTPlaylist(videos, false, function(video){
    jQuery("#viewCount").html(video.videoData.viewCount);
 });
 </code></pre>
+Or using the YTPData event fired once the data are retreived:
+<pre><code>
+jQuery("#myPlayerID").on("YTPData", function(e){
+    YTPConsole.append("******************************");
+    YTPConsole.append(e.prop.title);
+    YTPConsole.append(e.prop.description.replace(/\n/g, "<br/>"));
+    YTPConsole.append("******************************");
+});
+</code></pre>
 
 h2. External methods
 
