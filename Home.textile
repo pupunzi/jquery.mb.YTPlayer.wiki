@@ -70,8 +70,6 @@ h2. Play a list of videos (from v. 2.5.0)
 * Define an array of objects containing the properties for each video:
 
 <pre><code>var videos = [
-             // a fake URL to test the component efficiency
-            {videoURL:"xxxxxxxxx",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false},
             {videoURL:"VuaJAgx0x_4",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true},
             {videoURL: "3ovA7zeviRo",containment:'body',autoPlay:true, mute:true, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:false},
             {videoURL: "u9k1FaMIYTs",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true}
@@ -86,7 +84,7 @@ h2. Play a list of videos (from v. 2.5.0)
 This method accepts 3 parameters:
 # *videos*: (array) the array of objects describing each video.
 # *shuffle*: (boolean) setting this to true you can have a random sequence of videos.
-# *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b> (video.videiData).
+# *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b> (video.videoData).
 
 h4. video.videoData properties:
 
