@@ -19,7 +19,7 @@ h2. JS call:
 
 <pre><code>
     $(function(){
-      $(".player").mb_YTPlayer();
+      $(".player").YTPlayer();
     });
 </code></pre>
 
@@ -86,7 +86,7 @@ h2. Play a list of videos (from v. 2.5.0)
 This method accepts 3 parameters:
 # *videos*: (array) the array of objects describing each video.
 # *shuffle*: (boolean) setting this to true you can have a random sequence of videos.
-# *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b>.
+# *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b> (video.videiData).
 
 h4. video.videoData properties:
 
