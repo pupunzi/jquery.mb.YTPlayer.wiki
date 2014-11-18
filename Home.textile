@@ -62,13 +62,14 @@ h2. Using jquery.mb.YTPlayer:
 *To initialize a YTPlayer as element background (from v. 1.2.1):*
 
 <pre><code><div id="P1" class="elementPlayer" style="display:block; margin: auto; background: rgba(0,0,0,0.5)" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'#ElementID',startAt:0,mute:false,autoPlay:false,loop:false,opacity:1}"></div>
+</code></pre>
 
 *What you can pass to the "videoURL" paramenter:*
+
 To retrive the video from YouTube you can use any of the following string:
 * The URL of the page containing the video (f. e.: https://www.youtube.com/watch?v=V2rifmjZuKQ).
 * The short URL available fron the YouTube share panel (f. e.: http://youtu.be/V2rifmjZuKQ).
 * The video ID (f. e.: V2rifmjZuKQ).
-</code></pre>
 
 h2. Play a list of videos (from v. 2.5.0)
 
