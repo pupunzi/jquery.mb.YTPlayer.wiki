@@ -97,7 +97,7 @@ This method accepts 3 parameters:
 # *shuffle*: (boolean) setting this to true you can have a random sequence of videos.
 # *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b> (video.videoData).
 
-h4. video.videoData properties:
+*video.videoData properties*:
 
 * category
 * commentCount
