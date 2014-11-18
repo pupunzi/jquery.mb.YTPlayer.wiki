@@ -68,11 +68,11 @@ h2. Using jquery.mb.YTPlayer:
 
 To retrive the video from YouTube you can use any of the following string:
 * The URL of the page containing the video 
-(f. e.: https://www.youtube.com/watch?v=V2rifmjZuKQ).
+*videoURL: 'https://www.youtube.com/watch?v=V2rifmjZuKQ'*.
 * The short URL available fron the YouTube share panel 
-(f. e.: http://youtu.be/V2rifmjZuKQ).
+*videoURL: 'http://youtu.be/V2rifmjZuKQ'*.
 * The video ID 
-(f. e.: V2rifmjZuKQ).
+*videoURL: 'V2rifmjZuKQ'*.
 
 h2. Play a list of videos (from v. 2.5.0)
 
