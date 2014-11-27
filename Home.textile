@@ -14,7 +14,7 @@ go to the "WordPress® component page":http://wordpress.org/extend/plugins/wpmby
 h3. Important notice!
 
 The plug in <b>works only if used under a web server</b>. It doesn't work if you run the HTML page as file (file://...).
-If you want to run it locally on your computer you need a web server installed (for ex: MAMP for Mac, XAMP for Windows,LAMP for linux).
+If you want to run it locally on your computer you need a web server installed (for ex: MAMP for Mac, XAMP for Windows,LAMP for linux) and reach the vile from localhost://....
 
 This player <b>doesn't work as background for devices</b> due to the restriction policy adopted by all on managing multimedia files via javascript. It fallsback to the default Youtube player if used as player (not applied to the body).
 
