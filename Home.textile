@@ -57,7 +57,11 @@ h2. Using jquery.mb.YTPlayer:
 
 *To initialize a YTPlayer as simple player:*
 
-<pre><code><div id="P1" class="player" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'self',startAt:50,mute:false,autoPlay:false,loop:false,opacity:.8}"></div></code></pre>
+<pre><code>
+<div id="P1" class="player" 
+     data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'self',startAt:50,mute:false,autoPlay:false,loop:false,opacity:.8}">
+</div>
+</code></pre>
 
 *To initialize a YTPlayer as background:*
 
