@@ -183,12 +183,12 @@ Let you change the video volume.
 For example:
 <pre><code><button onclick="$('#bgndVideo').setYTPVolume(20)">change volume</button></code></pre>
 
-*$.fn.muteYTPVolume()*
+*$.fn.muteYTP()*
 Let you mute the audio.
 For example:
 <pre><code><button onclick="$('#bgndVideo').muteYTPVolume()">mute</button></code></pre>
 
-*$.fn.unmuteYTPVolume()*
+*$.fn.unmuteYTP()*
 Let you unmute the audio.
 For example:
 <pre><code><button onclick="$('#bgndVideo').unmuteYTPVolume()">unmute</button></code></pre>
