@@ -57,7 +57,7 @@ h2. Using jquery.mb.YTPlayer:
 
 *To initialize a YTPlayer as simple player:*
 
-<pre><code><div id="P1" class="player" style="display:block; margin: auto; background: rgba(0,0,0,0.5)" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'self',startAt:50,mute:false,autoPlay:false,loop:false,opacity:.8}"></div></code></pre>
+<pre><code><div id="P1" class="player" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'self',startAt:50,mute:false,autoPlay:false,loop:false,opacity:.8}"></div></code></pre>
 
 *To initialize a YTPlayer as background:*
 
@@ -65,7 +65,7 @@ h2. Using jquery.mb.YTPlayer:
 
 *To initialize a YTPlayer as element background (from v. 1.2.1):*
 
-<pre><code><div id="P1" class="elementPlayer" style="display:block; margin: auto; background: rgba(0,0,0,0.5)" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'#ElementID',startAt:0,mute:false,autoPlay:false,loop:false,opacity:1}"></div>
+<pre><code><div id="P1" class="elementPlayer" data-property="{videoURL:'http://youtu.be/l_tHTmd5pgk',containment:'#ElementID',startAt:0,mute:false,autoPlay:false,loop:false,opacity:1}"></div>
 </code></pre>
 
 *What you can pass to the "videoURL" paramenter:*
