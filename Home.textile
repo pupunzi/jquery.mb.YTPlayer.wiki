@@ -45,7 +45,7 @@ h2. data-property:
   * *vol*: 1 to 100 (number) set the volume level of the video.
   * *startAt*: 20 (number) Set the seconds the video should start at.
   * *stopAt*: 20 (number) Set the seconds the video should stop at. If 0 is ignored.
-  * *autoplay*: true (boolean) or false play the video once ready.
+  * *autoPlay*: true (boolean) or false play the video once ready.
   * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
   * *showControls*: true (boolean) Show or hide the controls bar at the bottom of the page.
   * *addRaster*: false (boolean) Show or hide a raster image over the video.
