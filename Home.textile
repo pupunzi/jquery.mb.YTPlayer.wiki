@@ -232,7 +232,7 @@ brightness: {value: 0, unit: "%"},
 contrast  : {value: 0, unit: "%"},
 blur      : {value: 0, unit: "px"}
 
-Below the methods to manage filters; all those methods can be called after the YTPlayer has been initialized.
+Below you can find the list of available methods to manage filters; all those methods can be called after the YTPlayer has been initialized.
 
 *$.fn.YTPApplyFilter(filter, value)*
 Apply a css filter to the player; accept the name of the filter and the value.
