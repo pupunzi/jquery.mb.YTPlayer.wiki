@@ -152,71 +152,109 @@ jQuery("#myPlayerID").on("YTPData", function(e){
 
 h2. External methods
 
-*$.fn.changeMovie(opt)*
+*$.fn.YTPChangeMovie(opt)*
 This method let you change the video of the specified player.
 It accept an Object as parameter containing all the data-property (see above) you need for the video; the only required is the *videoURL* parameter that can contain either the complete URL or the short URL provided by Youtube or the video ID.
 For example:
-<pre><code><button onclick="jQuery('#bgndVideo').changeMovie({videoURL:'http://youtu.be/3ovA7zeviRo',ratio:'4/3'})"> Dan Graham - Body Press, 1972 </button></code></pre>
+<pre><code><button onclick="jQuery('#bgndVideo').YTPChangeMovie({videoURL:'http://youtu.be/3ovA7zeviRo',ratio:'4/3'})"> Dan Graham - Body Press, 1972 </button></code></pre>
 
-*$.fn.playYTP()*
+*$.fn.YTPPlay()*
 Let you play the video.
 For example:
-<pre><code><button onclick="$('#bgndVideo').playYTP()">play</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPPlay()">play</button></code></pre>
 
-*$.fn.pauseYTP()*
+*$.fn.YTPPause()*
 Let you pause the video.
 For example:
-<pre><code><button onclick="$('#bgndVideo').pauseYTP()">pause</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPPause()">pause</button></code></pre>
 
-*$.fn.stopYTP()*
+*$.fn.YTPStop()*
 Let you stop the video.
 For example:
-<pre><code><button onclick="$('#bgndVideo').stopYTP()">stop</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPStop()">stop</button></code></pre>
 
-*$.fn.fullscreen()*
+*$.fn.YTPFullscreen()*
 Let you switch video from background to front.
 For example:
-<pre><code><button onclick="$('#bgndVideo').fullscreen()">bring to front / send to back</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPFullscreen()">bring to front / send to back</button></code></pre>
 
-*$.fn.setYTPVolume(val)*
+*$.fn.YTPSetVolume(val)*
 Let you change the video volume.
 For example:
-<pre><code><button onclick="$('#bgndVideo').setYTPVolume(20)">change volume</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPSetVolume(20)">change volume</button></code></pre>
 
-*$.fn.muteYTP()*
+*$.fn.YTPMute()*
 Let you mute the audio.
 For example:
-<pre><code><button onclick="$('#bgndVideo').muteYTPVolume()">mute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPMute()">mute</button></code></pre>
 
-*$.fn.unmuteYTP()*
+*$.fn.YTPUnmute()*
 Let you unmute the audio.
 For example:
-<pre><code><button onclick="$('#bgndVideo').unmuteYTPVolume()">unmute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPUnmute()">unmute</button></code></pre>
 
-*$.fn.toggleVolume()*
+*$.fn.YTPToggleVolume()*
 Let you switch from mute to unmute.
 For example:
-<pre><code><button onclick="$('#bgndVideo').toggleVolume()">unmute/unmute</button></code></pre>
+<pre><code><button onclick="$('#bgndVideo').YTPToggleVolume()">unmute/unmute</button></code></pre>
 
-*$.fn.getPlayer()*
+*$.fn.YTPGetPlayer()*
 Let you retrive the original player returned by the YouTube API. You can then apply all the methods available on the API itself.
 For example:
-<pre><code><button onclick="alert($('#bgndVideo').getPlayer().getPlayerState())">get state</button></code></pre>
+<pre><code><button onclick="alert($('#bgndVideo').YTPGetPlayer().getPlayerState())">get state</button></code></pre>
 
-*$.fn.getDataFromFeed()*
-Returns all the feed data of the current video.
+*$.fn.YTPGetDataFromFeed()*
+Returns all the feed data of the current video as JSON.
 For example:
-<pre><code><button onclick="console.log($('#bgndVideo').getDataFromFeed())">get feed data</button></code></pre>
+<pre><code><button onclick="console.log($('#bgndVideo').YTPGetDataFromFeed())">get feed data</button></code></pre>
 
-*$.fn.playNext()*
+*$.fn.YTPPlayNext()*
 Available only if you are playing a video list; goes to the next video in the play list.
 For example:
-<pre><code><button onclick="jQuery('#bgndVideo').playNext()">play next</button></code></pre>
+<pre><code><button onclick="jQuery('#bgndVideo').YTPPlayNext()">play next</button></code></pre>
 
-*$.fn.playPrev()*
+*$.fn.YTPPlayPrev()*
 Available only if you are playing a video list; goes to the previous video in the play list.
 For example:
-<pre><code><button onclick="jQuery('#bgndVideo').playPrev()">play previous</button></code></pre>
+<pre><code><button onclick="jQuery('#bgndVideo').YTPPlayPrev()">play previous</button></code></pre>
+
+h2. Filters:
+
+*$.fn.YTPApplyFilter(filter, value)*
+Apply a css filter to the player; accept the name of the filter and the value.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPApplyFilter('sepia', 50)">apply sepia effect</button></code></pre>
+
+*$.fn.YTPApplyFilters(filters)*
+Apply multiple css filter to the player; accept an object rapresenting the list of filters to be applied as key: value.
+For example:
+<pre><code>
+var filters = {
+  sepia: 50,
+  hue_rotate : 220
+}
+jQuery('#bgndVideo').YTPApplyFilters(filters)"
+</code></pre>
+
+*$.fn.YTPtoggleFilter(filter, value)*
+Toggle the filter from the passed value to 0 and viceversa; accept the name of the filter and the value.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPtoggleFilter('sepia', 50)">toggle sepia effect</button></code></pre>
+
+*$.fn.YTPRemoveFilter(filter, callback)*
+Remove the specified filter; accept the name of the filter and a callback function.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPRemoveFilter('sepia', function(filter){alert(filter)})">remove sepia effect</button></code></pre>
+
+*$.fn.YTPDisableFilters()*
+Disable all the appied filters.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPDisableFilters()">disable all filters</button></code></pre>
+
+*$.fn.YTPEnableFilters()*
+Disable all the appied filters.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPEnableFilters()">enable all filters</button></code></pre>
 
 h2. Events
 
