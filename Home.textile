@@ -219,6 +219,19 @@ For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPPlayPrev()">play previous</button></code></pre>
 
 h2. Filters:
+From version 2.8.5 you can apply css filters to the video; the available filters are:
+
+grayscale : {value: 0, unit: "%"},
+hue_rotate: {value: 0, unit: "deg"},
+invert    : {value: 0, unit: "%"},
+opacity   : {value: 0, unit: "%"},
+saturate  : {value: 0, unit: "%"},
+sepia     : {value: 0, unit: "%"},
+brightness: {value: 0, unit: "%"},
+contrast  : {value: 0, unit: "%"},
+blur      : {value: 0, unit: "px"}
+
+Below the methods to manage filters; all those methods can be called after the YTPlayer has been initialized.
 
 *$.fn.YTPApplyFilter(filter, value)*
 Apply a css filter to the player; accept the name of the filter and the value.
