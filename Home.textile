@@ -219,6 +219,7 @@ For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPPlayPrev()">play previous</button></code></pre>
 
 h2. Filters:
+
 From version 2.8.5 you can apply css filters to the video; the available filters are:
 
 grayscale : {value: 0, unit: "%"},
