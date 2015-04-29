@@ -268,7 +268,7 @@ For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPDisableFilters()">disable all filters</button></code></pre>
 
 *$.fn.YTPEnableFilters()*
-Disable all the appied filters.
+Enable all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPEnableFilters()">enable all filters</button></code></pre>
 
