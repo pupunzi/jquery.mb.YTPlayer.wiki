@@ -220,7 +220,9 @@ For example:
 
 h2. Filters:
 
-From version 2.8.5 you can apply css filters to the video; the available filters are:
+From version 2.8.5 you can apply css filters to the video (<b>Except for IE that will not render CSS filters</b>). 
+
+The available filters are:
 
 grayscale : {value: 0, unit: "%"},
 hue_rotate: {value: 0, unit: "deg"},
