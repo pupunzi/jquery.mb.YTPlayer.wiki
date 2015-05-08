@@ -110,34 +110,13 @@ h2. Play a list of videos (from v. 2.5.0)
 This method accepts 3 parameters:
 # *videos*: (array) the array of objects describing each video.
 # *shuffle*: (boolean) setting this to true you can have a random sequence of videos.
-# *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrived using the Feed API and stored in the <b>videoData</b> (video.videoData).
-
-*video.videoData properties*:
-
-	* videoData.id
-	* videoData.channelTitle
-	* videoData.title
-	* videoData.description
-	* videoData.thumb_max
-	* videoData.thumb_high
-	* videoData.thumb_medium
-
+# *callback*: (function) A callback function fired on each video change. it accept the actual "video" as parameter. The "video" element passed to the function contains all the information retrieved using the Youtube API and stored in the <b>videoData</b> (video.videoData).
 Example: 
 <pre><code>
 jQuery("#myPlayerID").YTPlaylist(videos, false, function(video){
    jQuery("#videoID").html(video.videoData.id);
    jQuery("#videoTitle").html(video.videoData.title);
-   jQuery("#videoDuration").html(jQuery.mbYTPlayer.formatTime(video.videoData.duration));
-   jQuery("#viewCount").html(video.videoData.viewCount);
-});
-</code></pre>
-Or using the YTPData event fired once the data are retrieved:
-<pre><code>
-jQuery("#myPlayerID").on("YTPData", function(e){
-    YTPConsole.append("******************************");
-    YTPConsole.append(e.prop.title);
-    YTPConsole.append(e.prop.description.replace(/\n/g, "<br/>"));
-    YTPConsole.append("******************************");
+   jQuery("#videoDesc").html(video.videoData.description);
 });
 </code></pre>
 
@@ -215,15 +194,15 @@ From version 2.8.5 you can apply css filters to the video (<b>Except for IE that
 
 The available filters are:
 
-grayscale : {value: 0, unit: "%"},
-hue_rotate: {value: 0, unit: "deg"},
-invert    : {value: 0, unit: "%"},
-opacity   : {value: 0, unit: "%"},
-saturate  : {value: 0, unit: "%"},
-sepia     : {value: 0, unit: "%"},
-brightness: {value: 0, unit: "%"},
-contrast  : {value: 0, unit: "%"},
-blur      : {value: 0, unit: "px"}
+* grayscale : 1-100,
+* hue_rotate: 1-360,
+* invert    : 1-100,
+* opacity   : 1-100,
+* saturate  : 1-400,
+* sepia     : 1-100,
+* brightness: 1-400,
+* contrast  : 1-400,
+* blur      : 1-100
 
 Below you can find the list of available methods to manage filters; all those methods can be called after the YTPlayer has been initialized.
 
@@ -292,9 +271,34 @@ $('#bgndVideo').on("YTPTime",function(e){
    if(currentTime == 20) //if the player is at the 20th second
       //do something
 });
-
-
 </code></pre>
+
+h2. YTPData event
+
+This event let you get informations on the video you are playing. To activate this option you need a **Youtube API key** that you can pass to the component as an option just before initializing the component:
+
+<pre><code>
+jQuery.mbYTPlayer.defaults.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
+var myVideo = jQuery(".player").YTPlayer();
+myVideo.on("YTPData", function(e){
+    YTPConsole.append("******************************");
+    YTPConsole.append(e.prop.title);
+    YTPConsole.append(e.prop.description.replace(/\n/g, "<br/>"));
+    YTPConsole.append("******************************");
+});
+</code></pre>
+
+*video.videoData properties*:
+
+* videoData.id
+* videoData.channelTitle
+* videoData.title
+* videoData.description
+* videoData.thumb_max
+* videoData.thumb_high
+* videoData.thumb_medium
+
+"how to obtain a Youtube API key":https://www.youtube.com/watch?v=7UbFGpQxrn0&feature=youtu.be
 
 h2. Google Analytics
 
