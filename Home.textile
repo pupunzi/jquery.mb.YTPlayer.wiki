@@ -114,22 +114,13 @@ This method accepts 3 parameters:
 
 *video.videoData properties*:
 
-* category
-* commentCount
-* description
-* duration
-* favoriteCount
-* id
-* likeCount
-* player
-* rating
-* ratingCount
-* thumbnail
-* title
-* updated
-* uploaded
-* uploader
-* viewCount
+	* videoData.id
+	* videoData.channelTitle
+	* videoData.title
+	* videoData.description
+	* videoData.thumb_max
+	* videoData.thumb_high
+	* videoData.thumb_medium
 
 Example: 
 <pre><code>
