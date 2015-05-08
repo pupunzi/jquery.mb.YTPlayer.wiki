@@ -275,7 +275,7 @@ $('#bgndVideo').on("YTPTime",function(e){
 
 h2. YTPData event
 
-This event let you get informations on the video you are playing. To activate this option you need a **Youtube API key** that you can pass to the component as an option just before initializing the component:
+This event let you get informations on the video you are playing. To activate this option you need a **Youtube API key** that you can pass to the component as an option just before initializing it:
 
 <pre><code>
 jQuery.mbYTPlayer.defaults.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
