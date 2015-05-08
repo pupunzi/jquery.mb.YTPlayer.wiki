@@ -288,6 +288,21 @@ myVideo.on("YTPData", function(e){
 });
 </code></pre>
 
+You can also refer to the data directly from the YTPlayer instance once the data are available:
+
+<pre><code>
+jQuery.mbYTPlayer.defaults.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
+
+var myVideo = jQuery(".player").YTPlayer();
+
+jQuery("#myButton").on("click", function(){
+   if(myVideo && myVideo[0].hasData){
+      jQuery("#myInfobox").html(myVideo[0].videoData.description);
+   }
+})
+</code></pre>
+Below the available video properties:
+
 *video.videoData properties*:
 
 * videoData.id
