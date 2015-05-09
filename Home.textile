@@ -175,9 +175,10 @@ For example:
 
 *$.fn.YTPGetVideoData()*
 Returns the info data of the current video as JSON.
+This method works only if the API key has been passed as option.
+
 For example:
 <pre><code><button onclick="console.log($('#bgndVideo').YTPGetDataFromFeed())">video info</button></code></pre>
-*This method works only if the API key has been passed as option.*
 
 *$.fn.YTPPlayNext()*
 Available only if you are playing a video list; goes to the next video in the play list.
