@@ -173,10 +173,11 @@ Let you retrive the original player returned by the YouTube API. You can then ap
 For example:
 <pre><code><button onclick="alert($('#bgndVideo').YTPGetPlayer().getPlayerState())">get state</button></code></pre>
 
-*$.fn.YTPGetDataFromFeed()*
-Returns all the feed data of the current video as JSON.
+*$.fn.YTPGetVideoData()*
+Returns the info data of the current video as JSON.
 For example:
-<pre><code><button onclick="console.log($('#bgndVideo').YTPGetDataFromFeed())">get feed data</button></code></pre>
+<pre><code><button onclick="console.log($('#bgndVideo').YTPGetDataFromFeed())">video info</button></code></pre>
+*This method works only if the API key has been passed as option.*
 
 *$.fn.YTPPlayNext()*
 Available only if you are playing a video list; goes to the next video in the play list.
@@ -294,8 +295,8 @@ You can also refer to the data directly from the YTPlayer instance once the data
 jQuery.mbYTPlayer.defaults.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
 var myVideo = jQuery(".player").YTPlayer();
 jQuery("#myButton").on("click", function(){
-   if(myVideo && myVideo.getVideoData()){
-      jQuery("#myInfobox").html(myVideo.getVideoData().description);
+   if(myVideo && myVideo.YTPGetVideoData()){
+      jQuery("#myInfobox").html(myVideo.YTPGetVideoData().description);
    }
 })
 </code></pre>
