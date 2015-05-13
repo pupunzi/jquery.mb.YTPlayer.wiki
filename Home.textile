@@ -18,7 +18,7 @@ If you want to run it locally on your computer you need a web server installed (
 
 * This player <b>doesn't work as background for devices</b> due to the restriction policy adopted by all on managing multimedia files via javascript. It fallsback to the default Youtube player if used as player (not applied to the body).
 
-h2. head inclusionx:
+h2. head inclusions:
 
 <pre><code>
 <link href="css/YTPlayer.css" media="all" rel="stylesheet" type="text/css">
