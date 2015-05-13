@@ -225,27 +225,27 @@ jQuery('#bgndVideo').YTPApplyFilters(filters)"
 </code></pre>
 
 *$.fn.YTPtoggleFilter(filter, value)*
-Toggle the filter from the passed value to 0 and viceversa; accept the name of the filter and the value.
+Toggles the filter from the passed value to 0 and viceversa; accept the name of the filter and the value.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPtoggleFilter('sepia', 50)">toggle sepia effect</button></code></pre>
 
 *$.fn.YTPToggleFilters(callback)*
-Toggle all the filters; accept a callback function.
+Toggles all the filters; accept a callback function.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPToggleFilters(function(val){alert('filters are enabled: ' + val)})">toggle all filters</button></code></pre>
 
 *$.fn.YTPRemoveFilter(filter, callback)*
-Remove the specified filter; accept the name of the filter and a callback function.
+Removes the specified filter; accept the name of the filter and a callback function.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPRemoveFilter('sepia', function(filter){alert(filter)})">remove sepia effect</button></code></pre>
 
 *$.fn.YTPDisableFilters()*
-Disable all the appied filters.
+Disables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPDisableFilters()">disable all filters</button></code></pre>
 
 *$.fn.YTPEnableFilters()*
-Enable all the appied filters.
+Enables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPEnableFilters()">enable all filters</button></code></pre>
 
@@ -253,17 +253,17 @@ h2. Events
 
 The player triggers a specific event for each state:
 
-* *YTPUnstarted*: before the video start playing (time is passed on the event object)
-* *YTPBuffering*: when video is buffering (time is passed on the event object)
-* *YTPStart*: when the video start playing (time is passed on the event object)
-* *YTPPause*: when the video pause (time is passed on the event object)
-* *YTPEnd*: when video end; you can retrieve the time on the event object.
-* *YTPFullScreenStart*: when video goes full screen modality
-* *YTPFullScreenEnd*: when video exit full screen modality
-* *YTPMuted*: when video is muted
-* *YTPUnmuted*: when video is unmuted
-* *YTPTime*: fired every seconds (time is passed on the event object: e.time)
-* *YTPData*: fired on feed data retrieved (prop are passed on the event object: e.prop)
+* *YTPUnstarted*: Before the video start playing (time is passed on the event object)
+* *YTPBuffering*: When video is buffering (time is passed on the event object)
+* *YTPStart*: When the video start playing (time is passed on the event object)
+* *YTPPause*: When the video pause (time is passed on the event object)
+* *YTPEnd*: When video end; you can retrieve the time on the event object.
+* *YTPFullScreenStart*: When video goes full screen modality
+* *YTPFullScreenEnd*: When video exit full screen modality
+* *YTPMuted*: When video is muted
+* *YTPUnmuted*: When video is unmuted
+* *YTPTime*: Fired every seconds (time is passed on the event object: e.time)
+* *YTPData*: Fired on feed data retrieved (prop are passed on the event object: e.prop)
 
 You can use these events to fire functions on a specific event as follow:
 
