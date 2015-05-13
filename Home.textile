@@ -229,6 +229,11 @@ Toggle the filter from the passed value to 0 and viceversa; accept the name of t
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPtoggleFilter('sepia', 50)">toggle sepia effect</button></code></pre>
 
+*$.fn.YTPToggleFilters(callback)*
+Toggle all the filters; accept a callback function.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPToggleFilters(function(val){alert('filters are enabled: ' + val)})">toggle all filters</button></code></pre>
+
 *$.fn.YTPRemoveFilter(filter, callback)*
 Remove the specified filter; accept the name of the filter and a callback function.
 For example:
