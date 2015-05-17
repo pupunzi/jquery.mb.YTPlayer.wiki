@@ -295,7 +295,7 @@ h2. YTPData event
 This event let you get informations on the video you are playing. To activate this option you need a **Youtube API key** that you can pass to the component as an option just before initializing it:
 
 <pre><code>
-jQuery.mbYTPlayer.defaults.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
+jQuery.mbYTPlayer.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
 var myVideo = jQuery(".player").YTPlayer();
 myVideo.on("YTPData", function(e){
     YTPConsole.append("******************************");
@@ -308,7 +308,7 @@ myVideo.on("YTPData", function(e){
 You can also refer to the data directly from the YTPlayer instance once the data are available:
 
 <pre><code>
-jQuery.mbYTPlayer.defaults.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
+jQuery.mbYTPlayer.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
 var myVideo = jQuery(".player").YTPlayer();
 jQuery("#myButton").on("click", function(){
    if(myVideo && myVideo.YTPGetVideoData()){
