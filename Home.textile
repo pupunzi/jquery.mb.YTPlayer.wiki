@@ -42,7 +42,7 @@ h2. HTML constructor:
 
 h2. data-property:
 
-*data-property is an attribute of the TAG where you can pass the settings of the player.
+*data-property is an attribute of the TAG where you can pass the settings of the player as an Object.
 
   * *mute*:  true (boolean) mute the audio;
   * *showControls*: true (boolean) show or hide the player controls;
