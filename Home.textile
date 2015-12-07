@@ -267,6 +267,7 @@ The player triggers a specific event for each state:
 * *YTPBuffering*: When video is buffering (time is passed on the event object)
 * *YTPReady*: When the video is ready to start playing
 * *YTPStart*: When the video start playing (time is passed on the event object)
+* *YTPPlay*: Each time the video change from paused to play.
 * *YTPPause*: When the video pause (time is passed on the event object)
 * *YTPEnd*: When video end; you can retrieve the time on the event object.
 * *YTPFullScreenStart*: When video goes full screen modality
