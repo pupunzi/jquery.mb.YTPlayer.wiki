@@ -300,10 +300,10 @@ This event let you get informations on the video you are playing. To activate th
 jQuery.mbYTPlayer.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
 var myVideo = jQuery(".player").YTPlayer();
 myVideo.on("YTPData", function(e){
-    YTPConsole.append("******************************");
-    YTPConsole.append(e.prop.title);
-    YTPConsole.append(e.prop.description.replace(/\n/g, "<br/>"));
-    YTPConsole.append("******************************");
+    console.debug("******************************");
+    console.debug(e.prop.title);
+    console.debug(e.prop.description.replace(/\n/g, "<br/>"));
+    console.debug("******************************");
 });
 </code></pre>
 
