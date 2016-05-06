@@ -278,7 +278,8 @@ For example:
 You can also use those method within the "YTPTime" event trigger to display a specific mask at a specific time during the video play.
 For example:
 <pre><code>
-        myPlayer.on("YTPTime", function (e) {
+       var myPlayer = jQuery("#bgndVideo").YTPlayer();
+       myPlayer.on("YTPTime", function (e) {
             var currentTime = e.time;
             switch (currentTime) {
                 case 1:
