@@ -259,6 +259,44 @@ Enables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#bgndVideo').YTPEnableFilters()">enable all filters</button></code></pre>
 
+h2. Mask:
+
+From version 3.0 you can apply a mask to the video. A mask is a png file that will overlay the video. 
+
+Below you can find the list of available methods to manage mask; all those methods can be called after the YTPlayer has been initialized.
+
+*$.fn.YTPAddMask("path/to/mask")*
+Add a mask to the target video player. If you call the YTPAddMask method while a mask has been already applied the previous mask will be replaced.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPAddMask('assets/mask-1.png')">Add Mask</button></code></pre>
+
+*$.fn.YTPRemoveMask()*
+Remove the previously applied mask from the target video player.
+For example:
+<pre><code><button onclick="jQuery('#bgndVideo').YTPRemoveMask()">Remove Mask</button></code></pre>
+
+You can also use those method within the "YTPTime" event trigger to display a specific mask at a specific time during the video play.
+For example:
+<pre><code>
+        myPlayer.on("YTPTime", function (e) {
+            var currentTime = e.time;
+            switch (currentTime) {
+                case 1:
+                    jQuery('#bgndVideo').YTPAddMask('assets/mask-2.png');
+                    break;
+                case 10:
+                    jQuery('#bgndVideo').YTPAddMask('assets/mask-1.png');
+                    break;
+                case 15:
+                    jQuery('#bgndVideo').YTPRemoveMask();
+                    break;
+                case 20:
+                    jQuery('#bgndVideo').YTPAddMask('assets/mask-4.png' );
+                    break;
+            }
+        });
+</code></pre>
+
 h2. Events
 
 The player triggers a specific event for each state:
