@@ -299,6 +299,26 @@ For example:
         });
 </code></pre>
 
+You can also define the mask via the options:
+
+<pre><code>
+       //Single mask
+       var myPlayer = jQuery("#[playerID]").YTPlayer({mask:'assets/mask-1.png'});
+</code></pre>
+Or:
+<pre><code>
+       //Multiple masks time:mask
+       var myPlayer = jQuery("#[playerID]").YTPlayer({
+            mask:{
+                0:'assets/mask-1.png',  // at the beginning
+                5:'assets/mask-4.png',
+                25:'assets/mask-1.png',
+                30: false,
+                50:'assets/mask-4.png'
+            }
+        });
+</code></pre>
+
 h2. Events
 
 The player triggers a specific event for each state:
