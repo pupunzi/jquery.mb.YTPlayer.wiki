@@ -299,7 +299,7 @@ For example:
         });
 </code></pre>
 
-You can also define the mask via the options:
+*You can also define the mask via the options:*
 
 <pre><code>
        //Single mask
