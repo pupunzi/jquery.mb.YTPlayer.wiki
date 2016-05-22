@@ -59,6 +59,7 @@ h2. data-property:
   * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
   * *showControls*: true (boolean) Show or hide the controls bar at the bottom of the page.
   * *addRaster*: false (boolean) Show or hide a raster image over the video.
+  * *mask*: 'path/to/mask' or object {0:'path/to/mask1', 20:'path/to/mask2', ...} or false. Add a mask to the player or a map of masks for each time specified.
   * *realfullscreen*: true (boolean) activate the new HTML5 full screen behavior.
   * *stopMovieOnBlur*: true (boolean) activate the pause behavior when the window loose focus.
   * *gaTrack*: true (boolean) activate the Google Analytics event tracker for that player.
