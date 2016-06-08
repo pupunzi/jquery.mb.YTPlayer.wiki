@@ -63,7 +63,7 @@ h2. data-property:
   * *realfullscreen*: true (boolean) activate the new HTML5 full screen behavior.
   * *stopMovieOnBlur*: true (boolean) activate the pause behavior when the window loose focus.
   * *gaTrack*: true (boolean) activate the Google Analytics event tracker for that player.
-  * *align*: 'ceter,center' (string) Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left').
+  * *align*: 'ceter,center' (string) *From version 3.0.3*. Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left').
 
 
 h2. Using jquery.mb.YTPlayer:
