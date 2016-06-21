@@ -274,6 +274,8 @@ Enables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPEnableFilters()">enable all filters</button></code></pre>
 
+check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo.html
+
 h2. Mask:
 
 From version 3.0 you can apply a mask to the video. A mask is a png file that will overlay the video. 
