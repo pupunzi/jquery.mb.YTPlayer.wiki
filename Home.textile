@@ -210,7 +210,7 @@ For example:
 *$.fn.YTPGetAlign()*
 Return the alignment of the actual video.
 For example:
-<pre><code><button onclick="alert(jQuery('#[playerID]').YTPgetAlign())">Get Align</button></code></pre>
+<pre><code><button onclick="alert(jQuery('#[playerID]').YTPGetAlign())">Get Align</button></code></pre>
 
 
 check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html
