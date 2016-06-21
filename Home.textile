@@ -335,6 +335,8 @@ Or:
         });
 </code></pre>
 
+check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo-masked.html
+
 h2. Events
 
 The player triggers a specific event for each state:
