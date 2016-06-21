@@ -213,7 +213,7 @@ For example:
 <pre><code><button onclick="alert(jQuery('#[playerID]').YTPGetAlign())">Get Align</button></code></pre>
 
 
-check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html
+*Check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html*
 
 h2. Filters:
 
@@ -274,7 +274,7 @@ Enables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPEnableFilters()">enable all filters</button></code></pre>
 
-check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo.html
+*Check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo.html*
 
 h2. Mask:
 
@@ -335,7 +335,7 @@ Or:
         });
 </code></pre>
 
-check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo-masked.html
+*Check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo-masked.html*
 
 h2. Events
 
