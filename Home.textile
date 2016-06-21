@@ -202,6 +202,17 @@ Available only if you are playing a video list; goes to the previous video in th
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPPlayPrev()">play previous</button></code></pre>
 
+*$.fn.YTPSetAlign()*
+Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left')
+For example:
+<pre><code><button onclick="jQuery('#[playerID]').YTPSetAlign('top,right')">Top/Right</button></code></pre>
+
+*$.fn.YTPGetAlign()*
+Return the alignment of the actual video.
+For example:
+<pre><code><button onclick="alert(jQuery('#[playerID]').YTPgetAlign())">Get Align</button></code></pre>
+
+
 h2. Filters:
 
 From version 2.8.5 you can apply css filters to the video (<b>Except for IE that will not render CSS filters</b>). 
