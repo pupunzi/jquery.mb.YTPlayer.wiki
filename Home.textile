@@ -213,7 +213,7 @@ For example:
 <pre><code><button onclick="alert(jQuery('#[playerID]').YTPgetAlign())">Get Align</button></code></pre>
 
 
-check the example at "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html
+check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html
 
 h2. Filters:
 
