@@ -213,6 +213,8 @@ For example:
 <pre><code><button onclick="alert(jQuery('#[playerID]').YTPgetAlign())">Get Align</button></code></pre>
 
 
+check the example at "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html
+
 h2. Filters:
 
 From version 2.8.5 you can apply css filters to the video (<b>Except for IE that will not render CSS filters</b>). 
