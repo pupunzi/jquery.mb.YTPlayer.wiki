@@ -132,6 +132,8 @@ jQuery("#myPlayerID").YTPlaylist(videos, false, function(video){
 });
 </code></pre>
 
+*Check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_videoList_autoChange.html*
+
 h2. External methods
 
 *$.fn.YTPChangeMovie(opt)*
