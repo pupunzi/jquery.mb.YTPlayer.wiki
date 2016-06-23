@@ -294,6 +294,12 @@ Remove the previously applied mask from the target video player.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPRemoveMask()">Remove Mask</button></code></pre>
 
+*$.fn.YTPToggleMask()*
+toggle actual mask on and off.
+For example:
+<pre><code><button onclick="jQuery('#[playerID]').YTPToggleMask()">Toggle Mask</button></code></pre>
+
+
 You can also use those method within the "YTPTime" event trigger to display a specific mask at a specific time during the video play.
 For example:
 <pre><code>
