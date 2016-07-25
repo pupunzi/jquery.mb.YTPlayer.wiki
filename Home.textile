@@ -207,7 +207,7 @@ For example:
 *$.fn.YTPPlayIndex(idx)*
 Available only if you are playing a video list; goes to a specific video in the play list based on the index.
 For example:
-<pre><code><button onclick="jQuery('#[playerID]').YTPPlayPrev()">play previous</button></code></pre>
+<pre><code><button onclick="jQuery('#[playerID]').YTPPlayIndex(2)">play the second video in the list</button></code></pre>
 
 *$.fn.YTPSetAlign()*
 Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left')
