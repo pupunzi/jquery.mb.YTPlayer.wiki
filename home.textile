@@ -287,6 +287,18 @@ Enables all the appied filters.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPEnableFilters()">enable all filters</button></code></pre>
 
+You can also apply filters from the beginning invoking the method on the "onready" function as follow:
+
+<pre><code>    myPlayer = jQuery('#[playerID]').YTPlayer( {
+			onReady: function( player ) {
+                           var filters = {
+                              sepia: 50,
+                              hue_rotate : 220
+                           }
+                           myPlayer.YTPApplyFilters(filters)
+			}
+		});    </code></pre>
+
 *Check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo.html*
 
 h2. Mask:
