@@ -1,7 +1,6 @@
 h1. jquery.mb.YTPlayer
 
-This is a jQuery component that let you play a Youtube® movie in a chromeless player.
-You can even use a movie as background of your HTML page.
+This is a jQuery component that let you play a Youtube® movie as background of your page or of an element of your page.
 
 !https://pupunzi.open-lab.com/wp-content/uploads/2010/06/DSC03762.jpg!
 
