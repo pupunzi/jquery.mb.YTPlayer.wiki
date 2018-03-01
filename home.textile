@@ -63,6 +63,8 @@ h2. data-property:
   * *gaTrack*: true (boolean) activate the Google Analytics event tracker for that player.
   * *anchor*: 'ceter,center' (string) *From version 3.0.3*. Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left').
   * *showAnnotations*: false (boolean) Define if the player should or not show annotations.
+  * *useOnMobile*: true (boolean) Define if the player should render on mobile devices.
+  * *abundance*: 0.2 (float) define the percentage of the size to add as abundance.
 
   * *onReady*: (function) You can pass a function that will be fired once the player is ready; it will pass the YTPlayer object as parameter.
   * *onError*: (function) You can pass a function that will be fired if there's an error loading the video; it will pass the YTPlayer object and the error as parameter.
