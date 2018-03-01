@@ -84,8 +84,7 @@ h2. Using jquery.mb.YTPlayer:
 
 <pre><code>
 <div id="bgndVideo" class="player" 
-     data-property="{videoURL:'http://youtu.be/BsekcY04xvQ',containment:'body',autoPlay:true, mute:true, startAt:0, opacity:1}">
-</div>
+     data-property="{videoURL:'http://youtu.be/BsekcY04xvQ',containment:'body',autoPlay:true, mute:true, startAt:0, opacity:1}"></div>
 </code></pre>
 
 *To initialize a YTPlayer as element background (from v. 1.2.1):*
@@ -439,6 +438,20 @@ Below the available video properties:
 * videoData.thumb_medium
 
 "how to obtain a Youtube API key":https://www.youtube.com/watch?v=7UbFGpQxrn0&feature=youtu.be
+
+h2. Mobile
+
+From the 3.0 release the player will be rendered also on mobile devices with the unique difference that it needs a first touch on screen to start. You can anyway prevent the rendering on mobile by setting the "useOnMobile" option to false either on the video placeholder element or initializing the player:
+
+<pre><code>
+var myPlayer = jQuery(".player").YTPlayer({useOnMobile:false});
+</code></pre>
+
+Or:
+
+<pre><code>
+<div id="bgndVideo" class="player" data-property="{videoURL:'http://youtu.be/BsekcY04xvQ',containment:'body', useOnMobile:false, autoPlay:true, mute:true, startAt:0, opacity:1}"></div>
+</code></pre>
 
 h2. Google Analytics
 
