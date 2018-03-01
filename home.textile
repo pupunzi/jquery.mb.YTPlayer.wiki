@@ -43,7 +43,7 @@ h2. data-property:
 
   * *mute*:  true (boolean) mute the audio;
   * *showControls*: true (boolean) show or hide the player controls;
-  * *mobileFallbackImage*: absolute/path/to/image (string) The path to the fallback image in case of background video on mobile devices;
+  * *mobileFallbackImage*: absolute/path/to/image (string) The path to the fallback image in case of background video on mobile devices and the "useOnMobile" option is set to false;
 * *ratio*: '4/3', '16/9' or 'auto' (string) to set the aspect ratio of the movie; if 'auto' the aspect ratio will be retreived form the getDataFromFeed method.
   * *quality*: 'default' or 'small', 'medium', 'large', 'hd720', 'hd1080', 'highres'.
   * *opacity*: 0 to 1 (number) define the opacity of the video.
@@ -439,7 +439,7 @@ Below the available video properties:
 
 "how to obtain a Youtube API key":https://www.youtube.com/watch?v=7UbFGpQxrn0&feature=youtu.be
 
-h2. Mobile
+h2. Mobile devices
 
 From the 3.0 release the player will be rendered also on mobile devices with the unique difference that it needs a first touch on screen to start. You can anyway prevent the rendering on mobile by setting the "useOnMobile" option to false either on the video placeholder element or initializing the player:
 
