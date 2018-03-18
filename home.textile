@@ -66,7 +66,6 @@ h2. data-property:
   * *anchor*: 'ceter,center' (string) *From version 3.0.3*. Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left').
   * *showAnnotations*: false (boolean) Define if the player should or not show annotations.
   * *cc_load_policy*: false (boolean) Define if the player should or not show subtitles.
-  * *useOnMobile*: true (boolean) Define if the player should render on mobile devices.
   * *abundance*: 0.2 (float) define the percentage of the size to add as abundance.
 
   * *onReady*: (function) You can pass a function that will be fired once the player is ready; it will pass the YTPlayer object as parameter.
