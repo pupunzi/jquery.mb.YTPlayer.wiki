@@ -62,6 +62,7 @@ h2. data-property:
   * *mask*: 'path/to/mask' or object {0:'path/to/mask1', 20:'path/to/mask2', ...} or false. *From version 3.0*. Add a mask to the player or a map of masks for each time specified.
   * *realfullscreen*: true (boolean) activate the new HTML5 full screen behavior.
   * *stopMovieOnBlur*: true (boolean) activate the pause behavior when the window loose focus.
+  * *playOnlyIfVisible*: false (boolean) activate the pause behavior when the player is out of screen.
   * *gaTrack*: true (boolean) activate the Google Analytics event tracker for that player.
   * *anchor*: 'ceter,center' (string) *From version 3.0.3*. Define how the video will behave once the window is resized; possible value are: 'top,bottom,left,right,center'; it accept a pair of value comma separated (ex: 'top,right' or 'bottom,left').
   * *showAnnotations*: false (boolean) Define if the player should or not show annotations.
