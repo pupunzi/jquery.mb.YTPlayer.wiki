@@ -244,7 +244,7 @@ For example:
 *jQuery.fn.YTPSetAnchor(posX,posY)*
 Set the anchor point for the video; it accept a pair of top, left, right, bottom, center.
 For example:
-<pre><code><button onclick="alert(jQuery('#[playerID]').YTPSetAnchor('center,center'))">Set anchor</button></code></pre>
+<pre><code><button onclick="jQuery('#[playerID]').YTPSetAnchor('center,center')">Set anchor</button></code></pre>
 
 *Check the examples "here":http://pupunzi.com/mb.components/mb.YTPlayer/demo/demo_ext_methods.html*
 
