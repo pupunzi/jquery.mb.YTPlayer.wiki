@@ -56,7 +56,7 @@ h2. data-property:
   * *startAt*: 20 (number) Set the seconds the video should start at.
   * *stopAt*: 20 (number) Set the seconds the video should stop at. If 0 is ignored.
   * *remember_last_time*: true (boolean) if true living the page and getting back the video will start where it was left.
-  * *autoPlay*: true (boolean) or false play the video once ready.
+  * *autoPlay*: true (boolean) or false play the video once ready; with the latest vendor policy the autoplay works only if the mute option is set to true otherwise the video will start with the first click/touch user interaction with the page.
   * *showYTLogo*: true (boolean) Show or hide the YT logo and the link to the original video URL.
   * *addRaster*: false (boolean) Show or hide a raster image over the video.
   * *mask*: 'path/to/mask' or object {0:'path/to/mask1', 20:'path/to/mask2', ...} or false. *From version 3.0*. Add a mask to the player or a map of masks for each time specified.
