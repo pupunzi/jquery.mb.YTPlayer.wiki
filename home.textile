@@ -15,6 +15,10 @@ h3. Important notice!
 * The plugin <b>works only if used under a web server</b>. It doesn't work if you run the HTML page as file (file://...).
 If you want to run it locally on your computer you need a web server installed (for ex: MAMP for Mac, XAMP for Windows, LAMP for linux) and reach the file from http://localhost... or whatever you mapped in the Host file as localhost.
 
+* The plugin <b>doesn't work with jquery.slim.js</b> as it requires methods that have been removed from the slim version of jQuery.
+
+
+
 h2. head inclusions:
 
 <pre><code>
