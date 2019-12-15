@@ -169,7 +169,7 @@ For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPStop()">stop</button></code></pre>
 
 *jQuery.fn.YTPSeekTo(val)*
-Let you seek the video to a specific point.
+Let you seek the video to a specific second.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPSeekTo(20)">seek to 20 sec.</button></code></pre>
 
