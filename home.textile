@@ -173,6 +173,17 @@ Let you seek the video to a specific second.
 For example:
 <pre><code><button onclick="jQuery('#[playerID]').YTPSeekTo(20)">seek to 20 sec.</button></code></pre>
 
+*jQuery.fn.YTPGetPlaybackRate()*
+Let you get the actual video speed (playback rate).
+For example:
+<pre><code><button onclick="jQuery('#[playerID]').YTPGetPlaybackRate()">Get playback rate</button></code></pre>
+
+*jQuery.fn.YTPSetPlaybackRate(val)*
+Let you suggest the video speed (playback rate).
+Possible value: 0.25, 0.5, 1, 1.5 and 2.
+For example:
+<pre><code><button onclick="jQuery('#[playerID]').YTPSetPlaybackRate(0.25)">Set playback rate</button></code></pre>
+
 *jQuery.fn.YTPFullscreen()*
 Let you switch video from background to front.
 For example:
