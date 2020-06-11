@@ -51,7 +51,8 @@ h2. data-property:
   * *mobileFallbackImage*: absolute/path/to/image (string) The path to the fallback image in case of background video on mobile devices and the "useOnMobile" option is set to false;
   * *coverImage*: absolute/path/to/image (string) The path to the image used as background for the player if autoplay is set to false; if not set the player will show the first frame;
   * *ratio*: '4/3', '16/9' or 'auto' (string) to set the aspect ratio of the movie; if 'auto' the aspect ratio will be retreived form the getDataFromFeed method.
-  * *quality*: 'default' or 'small', 'medium', 'large', 'hd720', 'hd1080', 'highres'.
+  * <del>*quality*: 'default' or 'small', 'medium', 'large', 'hd720', 'hd1080', 'highres'.</del> 
+The *quality* parameter has been deprecated on the YT API and never more used. YouTube adjusts the quality of your video stream based on your viewing conditions.
   * *opacity*: 0 to 1 (number) define the opacity of the video.
   * *containment*: (string) the CSS selector of the DOM element where you want the video background; if not specified it takes the "body"; if set to "self" the player will be instanced on that element.
   * *optimizeDisplay*: true (boolean) will fit the video size into the window size optimizing the view.
