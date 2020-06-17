@@ -128,7 +128,7 @@ h2. Play a list of videos (from v. 2.5.0)
 * Initialize the player using the "jQuery.fn.YTPlaylist(videos, shuffle, callback)" method:
 
 <pre><code>
-   jQuery("#[playerID]").YTPlaylist(videos, true);
+   jQuery("#[playerID]").YTPlaylist(Array, boolean, function);
 </code></pre>
 
 This method accepts 3 parameters:
