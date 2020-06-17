@@ -119,7 +119,7 @@ h2. Play a list of videos (from v. 2.5.0)
 
 * Define an array of objects containing the properties for each video:
 
-<pre><code>var videos = [
+<pre><code>let videos = [
             {videoURL:"VuaJAgx0x_4",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true},
             {videoURL: "3ovA7zeviRo",containment:'body',autoPlay:true, mute:true, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:false},
             {videoURL: "u9k1FaMIYTs",containment:'body',autoPlay:true, mute:false, startAt:0,opacity:1, loop:false, ratio:"4/3", addRaster:true}
@@ -286,7 +286,7 @@ For example:
 Apply multiple CSS filters to the player; accept an object representing the list of filters to be applied as key: value.
 For example:
 <pre><code>
-var filters = {
+let filters = {
   sepia: 50,
   hue_rotate : 220
 }
@@ -322,7 +322,7 @@ You can also apply filters from the beginning invoking the method on the "onread
 
 <pre><code>    myPlayer = jQuery('#[playerID]').YTPlayer( {
 			onReady: function( player ) {
-                           var filters = {
+                           let filters = {
                               sepia: 50,
                               hue_rotate : 220
                            }
@@ -357,9 +357,9 @@ For example:
 You can also use those methods within the "YTPTime" event trigger to display a specific mask at a specific time during the video play.
 For example:
 <pre><code>
-       var myPlayer = jQuery('#[playerID]').YTPlayer();
+       let myPlayer = jQuery('#[playerID]').YTPlayer();
        myPlayer.on("YTPTime", function (e) {
-            var currentTime = e.time;
+            let currentTime = e.time;
             switch (currentTime) {
                 case 1:
                     myPlayer.YTPAddMask('assets/mask-2.png');
@@ -381,12 +381,12 @@ For example:
 
 <pre><code>
        //Single mask
-       var myPlayer = jQuery("#[playerID]").YTPlayer({mask:'assets/mask-1.png'});
+       let myPlayer = jQuery("#[playerID]").YTPlayer({mask:'assets/mask-1.png'});
 </code></pre>
 Or:
 <pre><code>
        //Multiple masks time:mask
-       var myPlayer = jQuery("#[playerID]").YTPlayer({
+       let myPlayer = jQuery("#[playerID]").YTPlayer({
             mask:{
                 0:'assets/mask-1.png',  // at the beginning
                 5:'assets/mask-4.png',
@@ -421,12 +421,12 @@ You can use these events to fire functions on a specific event as follow:
 
 <pre><code>
 jQuery('#[playerID]').on("YTPEnd",function(e){
-   var currentTime = e.time;
+   let currentTime = e.time;
    //your code goes here
 });
 
 jQuery('#[playerID]').on("YTPTime",function(e){
-   var currentTime = e.time;
+   let currentTime = e.time;
    if(currentTime == 20) //if the player is at the 20th second
       //do something
 });
@@ -438,7 +438,7 @@ This event let you get informations on the video you are playing. To activate th
 
 <pre><code>
 jQuery.mbYTPlayer.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
-var myVideo = jQuery('#[playerID]').YTPlayer();
+let myVideo = jQuery('#[playerID]').YTPlayer();
 myVideo.on("YTPData", function(e){
     console.debug("******************************");
     console.debug(e.prop.title);
@@ -451,7 +451,7 @@ You can also refer to the data directly from the YTPlayer instance once the data
 
 <pre><code>
 jQuery.mbYTPlayer.apiKey = "xxxxxx_xxxxxxxxxxxxxxxxxxxx";
-var myPlayer = jQuery(".player").YTPlayer();
+let myPlayer = jQuery(".player").YTPlayer();
 jQuery("#myButton").on("click", function(){
    if(myPlayer && myPlayer.YTPGetVideoData()){
       jQuery("#myInfobox").html(myPlayer.YTPGetVideoData().description);
@@ -477,7 +477,7 @@ h2. Mobile devices
 From the 3.0 release the player will be rendered also on mobile devices with the unique difference that it needs a first touch on screen to start. You can anyway prevent the rendering on mobile by setting the "useOnMobile" option to false either on the video placeholder element or initializing the player:
 
 <pre><code>
-var myPlayer = jQuery(".player").YTPlayer({useOnMobile:false});
+let myPlayer = jQuery(".player").YTPlayer({useOnMobile:false});
 </code></pre>
 
 Or:
