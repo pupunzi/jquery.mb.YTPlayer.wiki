@@ -73,6 +73,7 @@ The *quality* parameter has been deprecated on the YT API and never more used. Y
   * *showAnnotations*: false (boolean) Define if the player should or not show annotations.
   * *cc_load_policy*: false (boolean) Define if the player should or not show subtitles.
   * *abundance*: 0.2 (float) define the percentage of the size to add as abundance.
+  * *useNoCookie*: true (bool) use https://www.youtube-nocookie.com host to serve the video.
 
   * *onReady*: (function) You can pass a function that will be fired once the player is ready; it will pass the YTPlayer object as parameter.
   * *onError*: (function) You can pass a function that will be fired if there's an error loading the video; it will pass the YTPlayer object and the error as parameter.
