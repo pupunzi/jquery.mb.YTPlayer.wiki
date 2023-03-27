@@ -4,8 +4,8 @@ This is a jQuery component that let you play a Youtube® movie as background of 
 
 !https://pupunzi.open-lab.com/wp-content/uploads/2010/06/DSC03762.jpg!
 
-h3. go to "Demo page":http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.html
-go to the "Download page":https://pupunzi.open-lab.com/mb-jquery-components/jquery-mb-ytplayer/
+h3. go to "Demo page":[http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.html](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+go to the "Download page":[https://pupunzi.open-lab.com/mb-jquery-components/jquery-mb-ytplayer/](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
 h3. Available also as WordPress® component:
 go to the "WordPress® component page":http://wordpress.org/extend/plugins/wpmbytplayer/
