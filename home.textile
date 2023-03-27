@@ -4,7 +4,7 @@ This is a jQuery component that let you play a Youtube® movie as background of 
 
 !https://pupunzi.open-lab.com/wp-content/uploads/2010/06/DSC03762.jpg!
 
-Download (https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip_
+"Download":https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip
 
 h3. Available also as WordPress® component:
 go to the "WordPress® component page":http://wordpress.org/extend/plugins/wpmbytplayer/
